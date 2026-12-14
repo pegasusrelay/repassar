@@ -1,0 +1,14 @@
+{
+  "casca_sem_conexao": "Sem conexão com o serviço. Confira a sua internet e tente de novo. (E-000)",
+  "casca_servidor_fora": "O serviço está fora do ar agora. Tente de novo em alguns minutos. (E-001)",
+  "casca_versao_antiga": "Esta versão do pacote está desatualizada. Atualize o pacote e tente de novo. (E-002)",
+  "forn_pix_invalida": "A chave Pix não é válida para o tipo escolhido. Confira e tente de novo. (E-058)",
+  "forn_abertura": "Como vai ser: 1) você informa nome e WhatsApp; 2) diz o plano da sua conta e quanto dela quer ceder; 3) conecta a conta na página de aprovação da Anthropic, no navegador, sem passar os seus dados de acesso a ninguém; 4) se o teste da conta for pedido, responde ok para ele começar; 5) cadastra a chave Pix fora do chat, em /plugin configure repassar@repassar; 6) pronto. (E-113)",
+  "forn_pix_ausente": "Falta a chave Pix. Digite /plugin configure repassar@repassar, preencha a opção Chave Pix e abra um novo chat: a chave segue sozinha, sem passar pelo chat. (E-118)",
+  "conectar_falhou": "Não deu para gerar a chave de uso da sua conta. Confira se o Claude Code está instalado e tente de novo. (E-064)",
+  "conectar_sem_chave": "A chave de uso da sua conta não chegou em 9 minutos. Comece a conexão de novo. (E-065)",
+  "forn_regra_pagamento": "Você recebe toda segunda-feira, até as 20h, no Pix cadastrado. Cada segunda paga a semana retrasada (de segunda a domingo). (E-133)",
+  "p_entrar_pelo_chat": "Para entrar, escreva painel no Claude Code. O link vale uma vez, por 5 minutos. (E-244)",
+  "p_link_abrir": "Abra o link abaixo no navegador para entrar no painel. Ele vale uma vez, por 5 minutos. (E-278)",
+  "cad_abertura_email": "Como vai ser: 1) você informa nome, WhatsApp e e-mail, e digita o código de 6 números que chega no e-mail; 2) diz o plano da sua conta e quanto dela quer ceder; 3) conecta a conta na página de aprovação da Anthropic, no navegador, sem passar os seus dados de acesso a ninguém; 4) se o teste da conta for pedido, responde ok para ele começar; 5) cadastra a chave Pix fora do chat, em /plugin configure repassar@repassar; 6) pronto. (E-380)"
+}

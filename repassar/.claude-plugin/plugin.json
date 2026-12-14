@@ -1,0 +1,20 @@
+{
+  "name": "repassar",
+  "version": "0.1.4",
+  "description": "Repasse da sua conta do Claude pelo chat.",
+  "userConfig": {
+    "servidor": {
+      "type": "string",
+      "title": "Servidor",
+      "description": "Endereço do serviço",
+      "sensitive": false,
+      "default": "https://nucleo-producao.up.railway.app"
+    },
+    "pix": {
+      "type": "string",
+      "title": "Chave Pix",
+      "description": "Sua chave Pix para receber",
+      "sensitive": true
+    }
+  }
+}

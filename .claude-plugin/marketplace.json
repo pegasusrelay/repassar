@@ -1,0 +1,12 @@
+{
+  "name": "repassar",
+  "owner": {
+    "name": "repassar"
+  },
+  "plugins": [
+    {
+      "name": "repassar",
+      "source": "./repassar"
+    }
+  ]
+}
