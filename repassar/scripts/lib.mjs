@@ -3,7 +3,7 @@ import { homedir } from 'node:os';
 import { join } from 'node:path';
 import { cabecalhos } from './instalacao.mjs';
 const TEXTOS = JSON.parse(readFileSync(new URL('./textos.json', import.meta.url), 'utf8'));
-const PADRAO = 'https://nucleo-producao.up.railway.app';
+const PADRAO = 'https://conexao.pegasusrelay.com';
 const TEMPO_MS = 10_000;
 export const texto = (id) => TEXTOS[id];
 export const imprimir = (linha) => { process.stdout.write(linha + '\n'); };

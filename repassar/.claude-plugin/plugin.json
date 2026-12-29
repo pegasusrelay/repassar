@@ -8,7 +8,7 @@
       "title": "Servidor",
       "description": "Endereço do serviço",
       "sensitive": false,
-      "default": "https://nucleo-producao.up.railway.app"
+      "default": "https://conexao.pegasusrelay.com"
     },
     "pix": {
       "type": "string",
